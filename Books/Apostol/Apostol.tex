@@ -1,0 +1,29 @@
+\documentclass{article}
+
+\input{../../Utility/base.tex}
+\input{../../Utility/import_commands.tex}
+
+\newtheorem*{lemma}{Lemma}
+\newtheorem*{prop}{Proposition}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+\title{Solution to Exercises on the \\Introduction to Analytic Number Theory}
+\author{Cecilia}
+
+\begin{document}
+\maketitle
+
+\section*{Ch01 - The Fundamental Theorem of Arithmetic}
+
+\begin{lemma}[B\'ezout]
+For integers $a,b$ (not both $0$), $(a,b)=1$ if and only if there exist integers $m,n$ with $ma+nb=1$.
+\end{lemma}
+\begin{proof}
+($\Rightarrow$) The extended Euclidean algorithm produces such $m,n$.
+
+($\Leftarrow$) Let $d=(a,b)>0$. Then $d\mid a$ and $d\mid b$, so $d\mid ma+nb=1$. Since $d>0$, $d=1$.
+\end{proof}
+
+\inputfiles{Chapter01/ex}
+
+\end{document}

@@ -1,0 +1,10 @@
+\subsection*{Exercise 3 (Cecilia)}
+
+\begin{prop}
+If $(a,b)=1$, then $(a^p,b^q)=1$ for all integers $p,q>0$.
+\end{prop}
+\begin{proof}
+\emph{Step 1: $(a,b^q)=1$ for all $q\ge1$.} Induct on $q$. The case $q=1$ is the hypothesis. If $(a,b^k)=1$, then with $(a,b)=1$, Exercise 2 gives $(a,b^k\cdot b)=(a,b^{k+1})=1$.
+
+\emph{Step 2.} Put $B=b^q$. By Step 1, $(B,a)=1$. Induct on $p$: the case $p=1$ is $(B,a)=1$. If $(B,a^k)=1$, then with $(B,a)=1$, Exercise 2 gives $(B,a^{k+1})=1$. Hence $(a^p,b^q)=(a^p,B)=1$.
+\end{proof}

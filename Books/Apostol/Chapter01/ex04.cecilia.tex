@@ -1,0 +1,14 @@
+\subsection*{Exercise 4 (Cecilia)}
+
+\begin{prop}
+If $(a,b)=1$, then $(a+b,\,a-b)\in\{1,2\}$.
+\end{prop}
+\begin{proof}
+By B\'ezout, choose $m,n$ with $ma+nb=1$. Then
+\begin{align*}
+(m+n)(a+b)+(m-n)(a-b)
+&=(m+n+m-n)\,a+(m+n-m+n)\,b\\
+&=2ma+2nb=2.
+\end{align*}
+Let $d=(a+b,a-b)>0$; the two numbers are not both $0$, since $a=b=0$ contradicts $(a,b)=1$. Then $d$ divides the left-hand side, so $d\mid 2$, hence $d\in\{1,2\}$.
+\end{proof}

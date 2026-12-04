@@ -1,0 +1,17 @@
+\subsection*{Exercise 2 (Cecilia)}
+
+\begin{prop}
+If $(a,b)=1$ and $(a,c)=1$, then $(a,bc)=1$.
+\end{prop}
+\begin{proof}
+By B\'ezout, choose integers with
+\begin{align}
+ma+nb&=1, \label{eq:ch01q2a}\\
+pa+qc&=1. \label{eq:ch01q2b}
+\end{align}
+Multiplying \eqref{eq:ch01q2a} by $qc$ gives $maqc+nbqc=qc$. Adding $pa$ to both sides and using \eqref{eq:ch01q2b},
+\[
+pa+maqc+nbqc=pa+qc=1,
+\]
+that is, $(p+mqc)\,a+(nq)\,bc=1$. Hence $(a,bc)=1$ by B\'ezout.
+\end{proof}

@@ -46,6 +46,7 @@ Posting some math related latex documents
 - [Abstract Algebra: Theory and Applications](http://abstract.ups.edu/download.html), Thomas W. Judson, Robert A. Beezer
 - [Measure Theory](https://link.springer.com/book/10.1007/978-1-4614-6956-8), Donald L. Cohn
 - [Algebraic Number Theory](https://link.springer.com/book/10.1007/978-3-662-03983-0), Jürgen Neukirch
+- [Introduction to Analytic Number Theory](Books/Apostol/Apostol.tex), Tom M. Apostol
 
 # Papers
 - [Mathematical method and proof](https://www.andrew.cmu.edu/user/avigad/Papers/method.pdf), [Jeremy Avigad](https://www.andrew.cmu.edu/user/avigad/)

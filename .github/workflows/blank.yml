@@ -21,6 +21,11 @@ jobs:
         with:
           working_directory: Books/Algebra
           root_file: Algebra.tex
+      - name: Compile Apostol LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: Books/Apostol
+          root_file: Apostol.tex
       - name: Compile Jirka Real Analysis LaTeX document
         uses: xu-cheng/latex-action@v3
         with:
@@ -73,6 +78,7 @@ jobs:
             Books/DoneRight/DoneRight.pdf
             Books/BabyRudin/BabyRudin.pdf
             Books/Algebra/Algebra.pdf
+            Books/Apostol/Apostol.pdf
             Books/Jirka_RA/jirka_ra.pdf
             Books/Neukirch/Neukirch.pdf
             Notes.pdf

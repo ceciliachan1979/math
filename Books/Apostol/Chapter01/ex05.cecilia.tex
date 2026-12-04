@@ -1,0 +1,29 @@
+\subsection*{Exercise 5 (Cecilia)}
+
+\begin{prop}
+If $(a,b)=1$, then $(a+b,\,a^2-ab+b^2)\in\{1,3\}$.
+\end{prop}
+\begin{proof}
+By the Euclidean algorithm,
+\begin{equation}\label{eq:ch01q5a}
+(a+b,\,a^2-ab+b^2)=(a+b,\,3b^2)=(a+b,\,3ab),
+\end{equation}
+since $a^2-ab+b^2=(a+b)(a-2b)+3b^2$ and $3ab=3b(a+b)-3b^2$. Also
+\begin{align}
+(a+b,a)&=(b,a)=1, \label{eq:ch01q5b}\\
+(a+b,b)&=(a,b)=1. \label{eq:ch01q5c}
+\end{align}
+By Exercise 2 applied to \eqref{eq:ch01q5b} and \eqref{eq:ch01q5c},
+\begin{equation}\label{eq:ch01q5d}
+(a+b,\,ab)=1.
+\end{equation}
+
+\emph{Case 1: $3\nmid a+b$.} Then $(a+b,3)=1$. Together with \eqref{eq:ch01q5d}, Exercise 2 gives $(a+b,\,3ab)=1$.
+
+\emph{Case 2: $3\mid a+b$.} Let $c=(a+b)/3$. Then $c\mid a+b$ and $ab\mid ab$, and $(a+b,ab)=1$ by \eqref{eq:ch01q5d}, so Exercise 1 gives $(c,ab)=1$. Hence, by Theorem~1.4(c),
+\[
+(a+b,\,3ab)=(3c,\,3ab)=3\,(c,ab)=3.
+\]
+
+By \eqref{eq:ch01q5a}, in either case $(a+b,\,a^2-ab+b^2)\in\{1,3\}$.
+\end{proof}
