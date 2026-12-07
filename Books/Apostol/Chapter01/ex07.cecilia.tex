@@ -1,0 +1,34 @@
+\subsection*{Exercise 7 (Cecilia)}
+
+\begin{lemma}[Canonical representation of a rational number]
+Every rational number has a unique representation $a/b$ with $b>0$ and $(a,b)=1$.
+\end{lemma}
+\begin{proof}
+Existence follows by dividing the numerator and denominator by their positive gcd and, if necessary, changing both signs to make the denominator positive.
+
+For uniqueness, suppose $a/b=c/d$, where $b,d>0$ and $(a,b)=(c,d)=1$.
+By B\'ezout, $ma+nb=1$ for some integers $m,n$. Multiplying by $d$ and using $ad=bc$ gives
+\[
+d=mad+nbd=mbc+nbd=b(mc+nd).
+\]
+Put $k=mc+nd$, so $d=bk$. Substituting this into $ad=bc$ gives $abk=bc$. Since $b>0$, we may cancel $b$ to obtain $ak=c$.
+
+Thus $k$ divides both $c$ and $d$. Since $(c,d)=1$, we have $k=\pm1$. But $b,d>0$ and $d=bk$, so $k=1$. Hence $a=c$ and $b=d$.
+\end{proof}
+
+\begin{prop}
+If $(a,b)=(c,d)=1$, $b,d\ne0$, and $a/b+c/d$ is an integer, then $|b|=|d|$.
+\end{prop}
+\begin{proof}
+Write $a/b+c/d=n$ for an integer $n$. Then
+\[
+\frac{c}{d}=\frac{nb-a}{b},
+\qquad
+\frac{|c|}{|d|}=\frac{|nb-a|}{|b|}.
+\]
+By the Euclidean algorithm,
+\[
+(|nb-a|,|b|)=(|a|,|b|)=(a,b)=1.
+\]
+Also $(|c|,|d|)=(c,d)=1$, and $|b|,|d|>0$. Therefore both fractions are canonical representations of the same rational number. By the lemma, their denominators agree: $|b|=|d|$.
+\end{proof}
