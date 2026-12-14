@@ -1,0 +1,39 @@
+\subsection*{Exercise 11 (Cecilia)}
+
+\begin{prop}
+If $n>1$, then $n^4+4$ is composite.
+\end{prop}
+\begin{proof}
+Consider $x^4+4=0$. Then
+\[
+x^4=4e^{i(\pi+2k\pi)},
+\]
+so the roots are
+\[
+x=\sqrt{2}\,e^{i(\pi/4+k\pi/2)},\qquad k=0,1,2,3.
+\]
+Hence
+\[
+x\in\{1+i,\,-1+i,\,-1-i,\,1-i\}.
+\]
+Grouping conjugate pairs gives
+\[
+x^4+4=(x-(1+i))(x-(1-i))(x-(-1+i))(x-(-1-i)).
+\]
+Therefore
+\[
+x^4+4=(x^2-2x+2)(x^2+2x+2).
+\]
+This is the Sophie Germain identity.
+
+Substitute $x=n$:
+\[
+n^4+4=(n^2-2n+2)(n^2+2n+2).
+\]
+For $n>1$,
+\[
+n^2-2n+2=(n-1)^2+1>1,
+\]
+and clearly $n^2+2n+2>1$.
+So $n^4+4$ is expressed as a product of two integers greater than $1$, hence it is composite.
+\end{proof}

@@ -1,0 +1,28 @@
+\subsection*{Exercise 10 (Cecilia)}
+
+\begin{prop}
+Let $m=ax+by$ and $n=cx+dy$, where $ad-bc=\pm1$. Then $(m,n)=(x,y)$.
+\end{prop}
+\begin{proof}
+Since $m=ax+by$ and $n=cx+dy$, every common divisor of $x$ and $y$ also divides $m$ and $n$.
+
+Conversely, from
+\[
+dm=adx+bdy,\qquad bn=bcx+bdy,
+\]
+we obtain
+\[
+x=\frac{dm-bn}{ad-bc}.
+\]
+Similarly, from
+\[
+cm=acx+bcy,\qquad an=acx+ady,
+\]
+we obtain
+\[
+y=\frac{cm-an}{bc-ad}.
+\]
+Since $ad-bc=\pm1$, both $x$ and $y$ are integer combinations of $m$ and $n$. Thus every common divisor of $m$ and $n$ also divides $x$ and $y$.
+
+The two pairs therefore have the same common divisors, and hence $(m,n)=(x,y)$.
+\end{proof}

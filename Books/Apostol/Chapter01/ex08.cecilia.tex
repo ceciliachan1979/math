@@ -1,0 +1,26 @@
+\subsection*{Exercise 8 (Cecilia)}
+
+\begin{prop}
+For every integer $n\ge1$, there exist unique positive integers $a,b$ such that $n=a^2b$ and $b$ is squarefree.
+\end{prop}
+\begin{proof}
+For existence, if $n=1$, take $a=b=1$. Otherwise, by the fundamental theorem of arithmetic, write
+\[
+n=\prod_{i=1}^{r}p_i^{e_i},
+\]
+where the $p_i$ are distinct primes and $e_i\ge1$. Write $e_i=2k_i+\varepsilon_i$, where $k_i\ge0$ and $\varepsilon_i\in\{0,1\}$. Set
+\[
+a=\prod_{i=1}^{r}p_i^{k_i},
+\qquad
+b=\prod_{i=1}^{r}p_i^{\varepsilon_i}.
+\]
+Then $n=a^2b$, and $b$ is squarefree.
+
+For uniqueness, suppose $n=a^2b=c^2d$, where $a,b,c,d>0$ and $b,d$ are squarefree. Multiplying the two representations gives
+\[
+n^2=a^2c^2bd.
+\]
+Since $n^2$ and $a^2c^2$ have even exponents in their prime factorizations, so does $bd$. Thus $bd$ is a square.
+
+Each prime occurs with exponent at most one in each of $b$ and $d$. For its exponent in $bd$ to be even, it must occur in both or in neither. Hence $b$ and $d$ have the same prime factors, so $b=d$. Cancelling gives $a^2=c^2$, and positivity gives $a=c$.
+\end{proof}

@@ -1,0 +1,20 @@
+\subsection*{Exercise 9 (Cecilia)}
+
+\subsubsection*{(a)}
+The statement is false. Take $a=2$, $b=3$, and $n=144$. Then
+\[
+a^2=4\mid144,\qquad b^2=9\mid144,\qquad a^2<b^2,
+\]
+but $a\nmid b$, since $2\nmid3$.
+
+\subsubsection*{(b)}
+\begin{prop}
+If $b^2$ is the largest square divisor of $n$, then $a^2\mid n$ implies $a\mid b$.
+\end{prop}
+\begin{proof}
+Suppose $a^2\mid n$ but $a\nmid b$. By the fundamental theorem of arithmetic, some prime $p$ occurs to a higher power in $a$ than in $b$.
+
+Since $a^2\mid n$, the exponent of $p$ in $n$ is at least two more than its exponent in $b^2$. Thus the exponent of $p$ in $(pb)^2$ does not exceed its exponent in $n$. Every other prime has the same exponent in $(pb)^2$ as in $b^2$, which divides $n$. Hence $(pb)^2\mid n$.
+
+But $(pb)^2>b^2$, contradicting the choice of $b^2$ as the largest square divisor. Therefore $a\mid b$.
+\end{proof}
