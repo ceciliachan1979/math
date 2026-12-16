@@ -1,0 +1,17 @@
+\subsection*{Exercise 13 (Cecilia)}
+
+\subsubsection*{(a)}
+\begin{prop}
+If $a,b,m,n$ are positive integers, $(a,b)=1$, and $(a/b)^m=n$, then $b=1$.
+\end{prop}
+\begin{proof}
+Since $(a/b)^m=n$, we have $a^m=nb^m$, so $b^m\mid a^m$. By Exercise 12(a), $b\mid a$. Since $(a,b)=1$, it follows that $b=1$.
+\end{proof}
+
+\subsubsection*{(b)}
+\begin{prop}
+If $n$ is not the $m$th power of a positive integer, then $n^{1/m}$ is irrational.
+\end{prop}
+\begin{proof}
+Suppose, to the contrary, that $n^{1/m}$ is rational. Since $n^{1/m}>0$, write it in reduced form as $a/b$, where $a,b$ are positive integers and $(a,b)=1$. Then $(a/b)^m=n$, so by part (a), $b=1$. Hence $n=a^m$, contradicting the assumption that $n$ is not the $m$th power of a positive integer.
+\end{proof}

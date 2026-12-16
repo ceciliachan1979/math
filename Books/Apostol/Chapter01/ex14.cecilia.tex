@@ -1,0 +1,16 @@
+\subsection*{Exercise 14 (Cecilia)}
+
+\begin{prop}
+If $a,b,c,n$ are positive integers, $(a,b)=1$, and $ab=c^n$, then $a=x^n$ and $b=y^n$ for some positive integers $x,y$.
+\end{prop}
+\begin{proof}
+Every prime dividing $a$ or $b$ divides $ab=c^n$, and hence divides $c$. Write
+\[
+c=\prod_{i=1}^{k}p_i^{s_i}.
+\]
+For each $i$, let $q_i$ and $r_i$ be the exponents of $p_i$ in $a$ and $b$, respectively, allowing either exponent to be zero. From $ab=c^n$,
+\[
+q_i+r_i=ns_i.
+\]
+Since $(a,b)=1$, at most one of $q_i,r_i$ is nonzero. Thus the nonzero exponent, if any, equals $ns_i$, a multiple of $n$. Therefore every prime exponent in each of $a$ and $b$ is divisible by $n$. It follows that $a=x^n$ and $b=y^n$ for some positive integers $x,y$.
+\end{proof}

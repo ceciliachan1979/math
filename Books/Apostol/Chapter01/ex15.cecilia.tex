@@ -1,0 +1,24 @@
+\subsection*{Exercise 15 (Cecilia)}
+
+\begin{prop}
+Every integer $n\ge12$ is the sum of two composite positive integers.
+\end{prop}
+\begin{proof}
+Write $n=12+t$, where $t\ge0$, and consider the three possible residues of $t$ modulo $3$.
+
+If $t=3p$, then
+\[
+n=(6+3p)+6.
+\]
+If $t=3p+1$, then
+\[
+n=(9+3p)+4.
+\]
+If $t=3p+2$, then
+\[
+n=(6+3p)+8.
+\]
+In each case $p\ge0$. The summands $6+3p=3(p+2)$ and $9+3p=3(p+3)$ are composite, as are $4$, $6$, and $8$. Thus every $n\ge12$ is a sum of two composite integers.
+\end{proof}
+
+\emph{The bound is sharp:} $11$ is not a sum of two composite positive integers. The only possible composite summand at most $5$ is $4$, and $11-4=7$ is not composite.\par

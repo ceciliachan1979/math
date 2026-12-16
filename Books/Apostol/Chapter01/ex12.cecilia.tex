@@ -1,0 +1,38 @@
+\subsection*{Exercise 12 (Cecilia)}
+
+\subsubsection*{(a)}
+\begin{prop}
+For positive integers $a,b,n$, if $a^n\mid b^n$, then $a\mid b$.
+\end{prop}
+\begin{proof}
+Suppose $a^n\mid b^n$. For each prime power $p^r$ in the prime factorization of $a$, we have $p^{rn}\mid b^n$. Thus $p$ occurs in the prime factorization of $b$; if its exponent there is $s$, then
+\[
+rn\le sn.
+\]
+Since $n>0$, we have $r\le s$. This holds for every prime factor of $a$, so $a\mid b$. If $a=1$, the conclusion is immediate.
+\end{proof}
+
+\subsubsection*{(b)}
+The statement is false. Take $n=4$ and $m=10$. Then
+\[
+n^n=4^4=2^8\mid 2^{10}5^{10}=10^{10}=m^m,
+\]
+but $4\nmid10$.\par
+
+\subsubsection*{(c)}
+\begin{prop}
+For positive integers $a,b,n$, if $a^n\mid 2b^n$ and $n>1$, then $a\mid b$.
+\end{prop}
+\begin{proof}
+Suppose, for a contradiction, that $a^n\nmid b^n$.
+
+For any odd prime, let $p$ and $q$ be its exponents in $a$ and $b$, respectively. Its exponents in $a^n$ and $2b^n$ are $pn$ and $qn$, so $a^n\mid 2b^n$ implies $pn\le qn$, and hence $p\le q$. Thus no odd prime prevents $a^n$ from dividing $b^n$.
+
+Now let $p$ and $q$ be the exponents of $2$ in $a$ and $b$. Since $a^n\nmid b^n$, we must have $pn>qn$. But $a^n\mid 2b^n$ gives $pn\le qn+1$. Therefore
+\[
+qn<pn\le qn+1,
+\]
+so $pn=qn+1$, or $(p-q)n=1$. This is impossible because $n>1$.
+
+Hence $a^n\mid b^n$, and by part (a), $a\mid b$.
+\end{proof}
