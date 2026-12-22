@@ -1,0 +1,18 @@
+\subsection*{Exercise 16 (Cecilia)}
+
+\begin{prop}
+If $2^n-1$ is prime, then $n$ is prime.
+\end{prop}
+\begin{proof}
+We prove the contrapositive. If $n$ is composite, write $n=ab$ with integers $a,b>1$. The geometric-series formula gives
+\[
+1+2^a+2^{2a}+\cdots+2^{a(b-1)}
+=\frac{2^{ab}-1}{2^a-1}.
+\]
+Hence
+\[
+2^n-1=2^{ab}-1
+=(2^a-1)(1+2^a+2^{2a}+\cdots+2^{a(b-1)}).
+\]
+Both factors are greater than $1$, so $2^n-1$ is composite. Therefore, if $2^n-1$ is prime, then $n$ is prime.
+\end{proof}

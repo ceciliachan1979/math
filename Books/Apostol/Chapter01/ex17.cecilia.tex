@@ -1,0 +1,18 @@
+\subsection*{Exercise 17 (Cecilia)}
+
+\begin{prop}
+If $2^x+1$ is prime, where $x$ is a positive integer, then $x$ is a power of $2$.
+\end{prop}
+\begin{proof}
+For any odd positive integer $k$, the sum of two $k$th powers is divisible by the sum of their bases:
+\[
+a^k+b^k=(a+b)(a^{k-1}-a^{k-2}b+\cdots-ab^{k-2}+b^{k-1}).
+\]
+Suppose $x$ has an odd factor greater than $1$. Write $x=(2m+1)n$, where $m,n$ are positive integers. Then
+\[
+2^x+1=(2^n)^{2m+1}+1^{2m+1},
+\]
+so $2^n+1$ divides $2^x+1$. Since $1<2^n+1<2^x+1$, this is a nontrivial factorization, and $2^x+1$ is composite.
+
+Therefore, if $2^x+1$ is prime, $x$ has no odd factor greater than $1$. All its prime factors must be $2$, so $x$ is a power of $2$, including $x=1=2^0$.
+\end{proof}
