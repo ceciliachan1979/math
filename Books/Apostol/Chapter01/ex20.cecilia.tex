@@ -1,0 +1,29 @@
+\subsection*{Exercise 20 (Cecilia)}
+
+\begin{prop}
+The greatest common divisor of $826$ and $1890$ is $14$, and
+\[
+14=-16\cdot826+7\cdot1890.
+\]
+\end{prop}
+\begin{proof}
+The Euclidean algorithm gives
+\[
+\begin{aligned}
+1890&=2\cdot826+238,\\
+826&=3\cdot238+112,\\
+238&=2\cdot112+14,\\
+112&=8\cdot14.
+\end{aligned}
+\]
+Thus $\gcd(826,1890)=14$. Back-substitution gives
+\[
+\begin{aligned}
+14&=238-2\cdot112\\
+&=238-2(826-3\cdot238)\\
+&=7\cdot238-2\cdot826\\
+&=7(1890-2\cdot826)-2\cdot826\\
+&=-16\cdot826+7\cdot1890.
+\end{aligned}
+\]
+\end{proof}

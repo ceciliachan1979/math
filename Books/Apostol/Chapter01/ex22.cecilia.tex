@@ -1,0 +1,29 @@
+\subsection*{Exercise 22 (Cecilia)}
+
+\begin{prop}
+For integers $a,b$,
+\[
+(a,b)=(a+b,[a,b]).
+\]
+\end{prop}
+\begin{proof}
+First suppose $(a,b)=1$. If $a,b\ne0$, every prime factor of $[a,b]$ divides $a$ or $b$, by Exercise 21(a). Suppose such a prime $p$ also divides $a+b$. If $p\mid a$, then $p\mid(a+b)-a=b$; similarly, if $p\mid b$, then $p\mid a$. Either way, $p\mid(a,b)$, contradicting $(a,b)=1$. Hence $(a+b,[a,b])=1$.
+
+If $a=0$, then $(a,b)=1$ gives $|b|=1$, and $(a+b,[a,b])=(b,0)=1$. The case $b=0$ is symmetric.
+
+Now consider a pair $ca,cb$ with $(a,b)=1$ and $c>0$. Then $(ca,cb)=c$, while
+\[
+ca+cb=c(a+b),\qquad
+[ca,cb]=\frac{|(ca)(cb)|}{c}=c|ab|=c[a,b].
+\]
+By the coprime case,
+\[
+(ca+cb,[ca,cb])
+=(c(a+b),c[a,b])
+=c(a+b,[a,b])
+=c.
+\]
+Every pair of integers not both zero can be written in this form, with $c$ their positive gcd.
+
+Finally, if both integers are zero, both sides of the identity are zero.
+\end{proof}

@@ -1,0 +1,18 @@
+\subsection*{Exercise 19 (Cecilia)}
+
+\begin{prop}
+Let $a_1=a_2=1$ and $a_{n+1}=a_n+a_{n-1}$ for $n\ge2$. Then
+\[
+\gcd(a_n,a_{n+1})=1
+\]
+for every $n\ge1$.
+\end{prop}
+\begin{proof}
+For $n=1$, $\gcd(a_1,a_2)=\gcd(1,1)=1$. If $\gcd(a_n,a_{n+1})=1$, one step of the Euclidean algorithm gives
+\[
+\gcd(a_{n+1},a_{n+2})
+=\gcd(a_{n+1},a_{n+2}-a_{n+1})
+=\gcd(a_{n+1},a_n)=1.
+\]
+The result follows by induction.
+\end{proof}

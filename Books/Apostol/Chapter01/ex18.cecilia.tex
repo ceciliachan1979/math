@@ -1,0 +1,50 @@
+\subsection*{Exercise 18 (Cecilia)}
+
+\begin{prop}
+For positive integers $m\ne n$, the greatest common divisor of $a^{2^m}+1$ and $a^{2^n}+1$ is
+\[
+\gcd(a^{2^m}+1,a^{2^n}+1)
+=
+\begin{cases}
+1,&\text{if $a$ is even},\\
+2,&\text{if $a$ is odd}.
+\end{cases}
+\]
+\end{prop}
+\begin{proof}
+Since the gcd is symmetric in $m,n$, assume $m>n$. We first prove the hint, $a^{2^n}+1\mid a^{2^m}-2$.
+
+Consider the polynomials $X^{2^n}+1$ and $X^{2^m}-1$. The roots of the first are
+\[
+\operatorname{cis}\left(\frac{(2l+1)\pi}{2^n}\right),
+\qquad 0\le l<2^n.
+\]
+The roots of the second are
+\[
+\operatorname{cis}\left(\frac{2k\pi}{2^m}\right),
+\qquad 0\le k<2^m.
+\]
+For each $l$, let
+\[
+k=2^{m-n-1}(2l+1).
+\]
+Because $m>n$, this is an integer; as $l$ runs from $0$ to $2^n-1$, these are distinct integers between $0$ and $2^m-1$. Moreover,
+\[
+\operatorname{cis}\left(\frac{(2l+1)\pi}{2^n}\right)
+=
+\operatorname{cis}\left(\frac{2k\pi}{2^m}\right).
+\]
+Thus every root of $X^{2^n}+1$ is a distinct root of $X^{2^m}-1$, so $X^{2^n}+1$ divides $X^{2^m}-1$ in $\mathbb C[X]$. Let $F=X^{2^n}+1$ and $G=X^{2^m}-1$. Since $F$ is monic, polynomial division in $\mathbb Z[X]$ gives
+\[
+G=QF+R,\qquad Q,R\in\mathbb Z[X],\quad \deg R<\deg F.
+\]
+The root argument gives $F\mid G$ in $\mathbb C[X]$, so it also gives $F\mid R=G-QF$ there. If $R\ne0$, then $\deg R\ge\deg F$, contradicting the degree bound. Hence $R=0$, and $G=QF$ with $Q\in\mathbb Z[X]$.\footnote{This coefficient-ring step is needed so that evaluating at an integer gives integer divisibility. Copilot added this justification; I missed it in my original proof.} Evaluating at $X=a$ gives
+\[
+a^{2^n}+1\mid a^{2^m}-1=(a^{2^m}+1)-2.
+\]
+Therefore, by the Euclidean algorithm,
+\[
+\gcd(a^{2^m}+1,a^{2^n}+1)=\gcd(2,a^{2^n}+1).
+\]
+If $a$ is even, $a^{2^n}+1$ is odd, so this gcd is $1$. If $a$ is odd, $a^{2^n}+1$ is even, so the gcd is $2$.
+\end{proof}

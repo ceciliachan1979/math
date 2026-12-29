@@ -1,0 +1,80 @@
+\subsection*{Exercise 21 (Cecilia)}
+
+\subsubsection*{(a)}
+Suppose $a,b\ne0$, and write
+\[
+|a|=\prod_i p_i^{\alpha_i},
+\qquad
+|b|=\prod_i p_i^{\beta_i},
+\]
+using the same finite set of primes and allowing an exponent to be zero when a prime does not occur. For each prime $p_i$, the exponent in $(a,b)$ is $\min(\alpha_i,\beta_i)$, while the exponent in $|ab|$ is $\alpha_i+\beta_i$. Since $[a,b]=|ab|/(a,b)$, the exponent in $[a,b]$ is
+\[
+\alpha_i+\beta_i-\min(\alpha_i,\beta_i)
+=\max(\alpha_i,\beta_i).
+\]
+This holds for every prime, proving
+\[
+[a,b]=\prod_i p_i^{\max(\alpha_i,\beta_i)}.
+\]
+
+\subsubsection*{(b)}
+\[
+(a\mathbin{\mathrm D}b)\mathbin{\mathrm M}c
+=(a\mathbin{\mathrm M}c)\mathbin{\mathrm D}(b\mathbin{\mathrm M}c).
+\]
+First suppose $a,b,c\ne0$. Fix a prime $p$, and let $\alpha,\beta,\gamma$ be its exponents in $|a|,|b|,|c|$, respectively. By symmetry, assume $\alpha\le\beta$. The exponent of $p$ on the left is
+\[
+\max(\min(\alpha,\beta),\gamma)=\max(\alpha,\gamma).
+\]
+There are three possible orders for these exponents.
+\begin{itemize}
+\item If $\gamma\le\alpha\le\beta$, the left exponent is $\alpha$. The right exponent is
+\[
+\min(\max(\alpha,\gamma),\max(\beta,\gamma))
+=\min(\alpha,\beta)=\alpha.
+\]
+\item If $\alpha\le\gamma\le\beta$, the left exponent is $\gamma$. The right exponent is
+\[
+\min(\max(\alpha,\gamma),\max(\beta,\gamma))
+=\min(\gamma,\beta)=\gamma.
+\]
+\item If $\alpha\le\beta\le\gamma$, the left exponent is $\gamma$. The right exponent is
+\[
+\min(\max(\alpha,\gamma),\max(\beta,\gamma))
+=\min(\gamma,\gamma)=\gamma.
+\]
+\end{itemize}
+These cases include equality at the endpoints. Thus the two sides have the same exponent at every prime and are equal.
+
+Now consider zero inputs. If $c=0$, both sides are $0$. If $c\ne0$ and $a=0$, both sides equal $[b,c]$; if $c\ne0$ and $b=0$, both sides equal $[a,c]$. This proves the identity for all integers.
+
+\subsubsection*{(c)}
+\[
+(a\mathbin{\mathrm M}b)\mathbin{\mathrm D}c
+=(a\mathbin{\mathrm D}c)\mathbin{\mathrm M}(b\mathbin{\mathrm D}c).
+\]
+First suppose $a,b,c\ne0$. Fix a prime $p$, and let $\alpha,\beta,\gamma$ be its exponents in $|a|,|b|,|c|$, respectively. By symmetry, assume $\alpha\le\beta$. The exponent of $p$ on the left is
+\[
+\min(\max(\alpha,\beta),\gamma)=\min(\beta,\gamma).
+\]
+There are three possible orders for these exponents.
+\begin{itemize}
+\item If $\gamma\le\alpha\le\beta$, the left exponent is $\gamma$. The right exponent is
+\[
+\max(\min(\alpha,\gamma),\min(\beta,\gamma))
+=\max(\gamma,\gamma)=\gamma.
+\]
+\item If $\alpha\le\gamma\le\beta$, the left exponent is $\gamma$. The right exponent is
+\[
+\max(\min(\alpha,\gamma),\min(\beta,\gamma))
+=\max(\alpha,\gamma)=\gamma.
+\]
+\item If $\alpha\le\beta\le\gamma$, the left exponent is $\beta$. The right exponent is
+\[
+\max(\min(\alpha,\gamma),\min(\beta,\gamma))
+=\max(\alpha,\beta)=\beta.
+\]
+\end{itemize}
+These cases include equality at the endpoints. Thus the two sides have the same exponent at every prime and are equal.
+
+If $c=0$, both sides equal $[a,b]$. If $c\ne0$ and $a=0$, both sides equal $|c|$; if $c\ne0$ and $b=0$, both sides also equal $|c|$. This proves the identity for all integers.\par
