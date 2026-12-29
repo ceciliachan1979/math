@@ -1,0 +1,60 @@
+\subsection*{Exercise 24 (Cecilia)}
+
+\begin{lemma}
+For real numbers $a,b,h,k$,
+\[
+\begin{aligned}
+\min(a+h,b+k)={}&\min(a,b)+\min(h,k)\\
+&+\min\bigl(a-\min(a,b),\,k-\min(h,k)\bigr)\\
+&+\min\bigl(b-\min(a,b),\,h-\min(h,k)\bigr).
+\end{aligned}
+\]
+\end{lemma}
+\begin{proof}
+If $a\le b$ and $h\le k$, the left-hand side is $a+h$, and the right-hand side is
+\[
+a+h+\min(0,k-h)+\min(b-a,0)=a+h.
+\]
+If $a\le b$ and $k\le h$, the right-hand side is
+\[
+\begin{aligned}
+a+k+\min(0,0)+\min(b-a,h-k)
+&=\min(b-a+a+k,h-k+a+k)\\
+&=\min(b+k,a+h),
+\end{aligned}
+\]
+which is the left-hand side. The other cases are symmetric, interchanging $a$ with $b$ and $h$ with $k$.
+\end{proof}
+
+The quotients in the stated identity require $(a,b)\ne0$ and $(h,k)\ne0$.
+
+\begin{prop}
+For integers $a,b,h,k$ with $(a,b)\ne0$ and $(h,k)\ne0$,
+\[
+\begin{aligned}
+(ah,bk)={}&(a,b)(h,k)
+\left(\frac{a}{(a,b)},\frac{k}{(h,k)}\right)
+\left(\frac{b}{(a,b)},\frac{h}{(h,k)}\right).
+\end{aligned}
+\]
+In particular, if $(a,b)=(h,k)=1$, then $(ah,bk)=(a,k)(b,h)$.
+\end{prop}
+\begin{proof}
+First suppose $a,b,h,k$ are nonzero. For each prime $p$, let $A,B,H,K$ be its exponents in $|a|,|b|,|h|,|k|$, respectively. The exponent of $p$ on the left-hand side is $\min(A+H,B+K)$. The exponent on the right-hand side is
+\[
+\begin{aligned}
+&\min(A,B)+\min(H,K)\\
+&\quad+\min\bigl(A-\min(A,B),\,K-\min(H,K)\bigr)\\
+&\quad+\min\bigl(B-\min(A,B),\,H-\min(H,K)\bigr).
+\end{aligned}
+\]
+These are equal by the lemma. Thus the identity holds prime by prime.
+
+Now suppose $a=0$. Since $(a,b)\ne0$, we have $b\ne0$. The left-hand side is $|bk|$, while the right-hand side is
+\[
+|b|(h,k)\left|\frac{k}{(h,k)}\right|1=|b||k|.
+\]
+The last factor is $1$ because $b/(a,b)=b/|b|=\pm1$. The other cases with a zero input follow by symmetry.
+
+Finally, if $(a,b)=(h,k)=1$, the identity becomes $(ah,bk)=(a,k)(b,h)$.
+\end{proof}
